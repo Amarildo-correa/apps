@@ -1,0 +1,39 @@
+{
+  "preset": "react-native",
+  "transform": {
+    "^.+\\.tsx?$": ["ts-jest", { "babelConfig": true, "diagnostics": true }]
+  },
+  "transformIgnorePatterns": [
+    "node_modules/(?!(jest-)?react-native|@react-native|@amazon-devices|use-latest-callback|react-native-safe-area-context|iso-639-3)"
+  ],
+  "modulePathIgnorePatterns": ["src/w3cmedia/shakaplayer/dist/"],
+  "testRegex": "/tst/.*\\.(test|spec)\\.(ts|tsx|js)$",
+  "moduleFileExtensions": ["ts", "tsx", "js", "jsx", "json", "node"],
+  "moduleNameMapper": {
+    "^~/(.*)$": "<rootDir>/src/$1"
+  },
+  "coverageDirectory": "<rootDir>/coverage",
+  "collectCoverageFrom": [
+    "src/**/*",
+    "!**/index.{ts,js,tsx}",
+    "!**/types.ts",
+    "!src/**/*.d.ts",
+    "!src/w3cmedia/polyfills/**",
+    "!src/w3cmedia/shakaplayer/**"
+  ],
+  "collectCoverage": true,
+  "coverageReporters": [
+    "json",
+    "json-summary",
+    "lcov",
+    "text",
+    "clover",
+    "cobertura"
+  ],
+  "setupFiles": [
+    "<rootDir>/jest.setup.dimensions.js",
+    "./node_modules/@amazon-devices/react-native-kepler/jest/setup.js",
+    "./node_modules/react-native/jest/setup.js"
+  ],
+  "setupFilesAfterEnv": ["<rootDir>/jest.setup.ts"]
+}

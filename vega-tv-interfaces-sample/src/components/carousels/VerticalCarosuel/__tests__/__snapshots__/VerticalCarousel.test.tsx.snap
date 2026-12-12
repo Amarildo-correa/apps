@@ -1,0 +1,591 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VerticalCarousel renders correctly 1`] = `
+<View>
+  <View
+    style={
+      [
+        {
+          "alignItems": "stretch",
+          "flex": 1,
+          "flexDirection": "row",
+          "width": "90%",
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flex": 1,
+          "justifyContent": "center",
+          "overflow": "hidden",
+          "padding": 10,
+          "width": "100%",
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+            "justifyContent": "space-around",
+            "width": "100%",
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexBasis": "60%",
+              "justifyContent": "center",
+              "width": "100%",
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "height": "100%",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignContent": "center",
+                  "alignItems": "center",
+                  "flex": 1,
+                }
+              }
+            >
+              <Text
+                role="img"
+                variant="body"
+              />
+              <View
+                accessibilityIgnoresInvertColors={true}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#000",
+                      "justifyContent": "flex-end",
+                    },
+                    {
+                      "height": 270,
+                      "width": 170,
+                    },
+                  ]
+                }
+              >
+                <Image
+                  accessibilityIgnoresInvertColors={true}
+                  resizeMode="cover"
+                  source={
+                    {
+                      "uri": "https://d1v0fxmwkpxbrg.cloudfront.net/birds/360x540/01.jpg",
+                    }
+                  }
+                  style={
+                    [
+                      {
+                        "bottom": 0,
+                        "left": 0,
+                        "position": "absolute",
+                        "right": 0,
+                        "top": 0,
+                      },
+                      {
+                        "height": 270,
+                        "width": 170,
+                      },
+                      undefined,
+                    ]
+                  }
+                  testID="vertical-carousel-image-1"
+                />
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+    <View
+      style={
+        [
+          {
+            "alignItems": "center",
+            "flex": 1,
+            "justifyContent": "center",
+            "overflow": "hidden",
+            "padding": 10,
+            "width": "100%",
+          },
+        ]
+      }
+    >
+      <View
+        style={
+          {
+            "alignSelf": "stretch",
+            "flex": 1,
+            "marginTop": 25,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#fff",
+              "fontSize": 12,
+              "marginBottom": 10,
+            }
+          }
+        >
+          Shopify FlashList
+        </Text>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": false,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          hasTVPreferredFocus={true}
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": undefined,
+              "borderColor": "transparent",
+              "borderRadius": 15,
+              "borderWidth": 1,
+              "elevation": 0,
+              "flex": 1,
+              "marginBottom": 10,
+              "opacity": 1,
+              "padding": 8,
+              "width": "100%",
+            }
+          }
+          testID="box-1"
+        >
+          <View
+            style={
+              [
+                {
+                  "flex": 1,
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "width": "100%",
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "flex": 1,
+                    "justifyContent": "center",
+                    "overflow": "hidden",
+                    "padding": 10,
+                    "width": "100%",
+                  },
+                  {
+                    "alignItems": "flex-start",
+                    "flex": 1,
+                    "flexBasis": "10%",
+                    "justifyContent": "flex-start",
+                  },
+                ]
+              }
+            >
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={false}
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": undefined,
+                    "borderColor": "#fff",
+                    "borderRadius": 12.5,
+                    "borderWidth": 0.5,
+                    "height": 25,
+                    "justifyContent": "center",
+                    "opacity": 1,
+                    "width": 25,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#fff",
+                      "fontSize": 8,
+                    }
+                  }
+                >
+                  Play
+                </Text>
+              </View>
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "flex": 1,
+                    "justifyContent": "center",
+                    "overflow": "hidden",
+                    "padding": 10,
+                    "width": "100%",
+                  },
+                  {
+                    "alignItems": "flex-start",
+                    "flexBasis": "90%",
+                  },
+                ]
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#fff",
+                    "fontSize": 10,
+                  }
+                }
+              >
+                Title 1
+              </Text>
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 5,
+                    "marginVertical": 2.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                  2023-10-01
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                   • 
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                  5 min
+                </Text>
+              </View>
+              <Text
+                style={
+                  {
+                    "color": "#fff",
+                    "fontSize": 8,
+                  }
+                }
+              >
+                Short description 1
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": false,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          hasTVPreferredFocus={false}
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": undefined,
+              "borderColor": "transparent",
+              "borderRadius": 15,
+              "borderWidth": 1,
+              "elevation": 0,
+              "flex": 1,
+              "marginBottom": 10,
+              "opacity": 1,
+              "padding": 8,
+              "width": "100%",
+            }
+          }
+          testID="box-2"
+        >
+          <View
+            style={
+              [
+                {
+                  "flex": 1,
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "width": "100%",
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "flex": 1,
+                    "justifyContent": "center",
+                    "overflow": "hidden",
+                    "padding": 10,
+                    "width": "100%",
+                  },
+                  {
+                    "alignItems": "flex-start",
+                    "flex": 1,
+                    "flexBasis": "10%",
+                    "justifyContent": "flex-start",
+                  },
+                ]
+              }
+            >
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={false}
+                onClick={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": undefined,
+                    "borderColor": "#fff",
+                    "borderRadius": 12.5,
+                    "borderWidth": 0.5,
+                    "height": 25,
+                    "justifyContent": "center",
+                    "opacity": 1,
+                    "width": 25,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#fff",
+                      "fontSize": 8,
+                    }
+                  }
+                >
+                  Play
+                </Text>
+              </View>
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "flex": 1,
+                    "justifyContent": "center",
+                    "overflow": "hidden",
+                    "padding": 10,
+                    "width": "100%",
+                  },
+                  {
+                    "alignItems": "flex-start",
+                    "flexBasis": "90%",
+                  },
+                ]
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#fff",
+                    "fontSize": 10,
+                  }
+                }
+              >
+                Title 2
+              </Text>
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 5,
+                    "marginVertical": 2.5,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                  2023-10-02
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                   • 
+                </Text>
+                <Text
+                  style={
+                    {
+                      "color": "#ccc",
+                      "fontSize": 7,
+                    }
+                  }
+                >
+                  10 min
+                </Text>
+              </View>
+              <Text
+                style={
+                  {
+                    "color": "#fff",
+                    "fontSize": 8,
+                  }
+                }
+              >
+                Short description 2
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </View>
+</View>
+`;
